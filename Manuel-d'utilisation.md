@@ -9,7 +9,7 @@
 
 Le joueur ne pourra ni héberger, ni rejoindre de partie s’il n’a pas de pseudonyme.
 
-Contrôles :  
+**Contrôles :**  
 ↑ : avancer  
 ← , → : faire pivoter le vaisseau  
 Barre d’espace : tirer  
