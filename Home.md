@@ -16,5 +16,5 @@ Index:
 * Architecture du projet
 * [Packages et code](https://github.com/SebGonzalez/SpaceBattle/wiki/Packages-et-code)
 * [Précisions et conseils techniques](https://github.com/SebGonzalez/SpaceBattle/wiki/Pr%C3%A9cisions-et-conseils-techniques)
-* Bugs et TODO list
+* [Bugs et TODO list](https://github.com/SebGonzalez/SpaceBattle/wiki/Bugs-et-TODO-list)
 * Conseils pour une continuation du projet
