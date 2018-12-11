@@ -15,6 +15,6 @@ Index:
 * Manuel d'utilisation
 * Architecture du projet
 * Packages et code
-* Précisions techniques
+* Précisions et conseils techniques
 * Bugs et TODO list
 * Conseils pour une continuation du projet
